@@ -18,14 +18,14 @@ A powerful tool to create audio mashups from YouTube videos of your favorite sin
 
 ## Assignment Overview
 
-**Program 1**: A Python script (`102316085.py`) that:
+**Program 1**: A Python script (`102316072.py`) that:
 1.  Takes keyword/singer name, number of videos (`N`), trim duration (`Y`), and output filename as arguments.
 2.  Downloads `N` videos from YouTube.
 3.  Converts them to audio.
 4.  Cuts the first `Y` seconds from each.
 5.  Merges them into a single file.
 
-**Program 2**: A Web Interface (`102316085_app.py`) that:
+**Program 2**: A Web Interface (`102316072_app.py`) that:
 1.  Provides a form to input parameters.
 2.  Processes the mashup on the server.
 3.  Sends the result via Email (optional) and allows direct Download.
@@ -58,11 +58,11 @@ A powerful tool to create audio mashups from YouTube videos of your favorite sin
 
 The CLI tool allows you to generate mashups directly from your terminal.
 
-**File**: `102316085.py`
+**File**: `102316072.py`
 
 ### Usage
 ```bash
-python 102316085.py <SingerName> <NumberOfVideos> <AudioDuration> <OutputFileName>
+python 102316072.py <SingerName> <NumberOfVideos> <AudioDuration> <OutputFileName>
 ```
 
 ### Parameters
@@ -73,7 +73,7 @@ python 102316085.py <SingerName> <NumberOfVideos> <AudioDuration> <OutputFileNam
 
 ### Example
 ```bash
-python 102316085.py "diljit dosanjh" 5 15 "songs.mp3"
+python 102316072.py "diljit dosanjh" 5 15 "songs.mp3"
 ```
 *Successfully creates `output.mp3` in the current directory.*
 
@@ -83,7 +83,7 @@ python 102316085.py "diljit dosanjh" 5 15 "songs.mp3"
 
 The web application provides a user-friendly interface to generate and download mashups.
 
-**File**: `102316085_app.py`
+**File**: `102316072_app.py`
 
 ### How it Works
 The web service follows a strictly defined workflow to ensure a smooth user experience:
@@ -110,7 +110,7 @@ The web service follows a strictly defined workflow to ensure a smooth user expe
 
 Start the Streamlit server:
 ```bash
-streamlit run 102316085_app.py
+streamlit run 102316072_app.py
 ```
 Open your browser at `http://localhost:8501`.
 
